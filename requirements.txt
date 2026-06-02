@@ -1,0 +1,30 @@
+# ╔══════════════════════════════════════════════════════════════════╗
+# ║  AEGIS Cloud-Bridge · Python Requirements                       ║
+# ║  v3.0.0-PHALANX · PUNKS © tsann / punksm4ck                   ║
+# ╚══════════════════════════════════════════════════════════════════╝
+#
+# Install:
+#   pip install -r requirements.txt --break-system-packages
+#
+# Python >= 3.10 required (match-statement, parenthesized context managers)
+# Python >= 3.11 recommended (tomllib, exception groups, faster startup)
+
+# ── GUI Framework ─────────────────────────────────────────────────────────────
+PyQt6>=6.6.0
+
+# ── Standard Library (no install needed — listed for documentation) ───────────
+# http.server          — embedded proxy stub HTTP server (stdlib)
+# socketserver         — ThreadingMixIn for concurrent request handling (stdlib)
+# socket               — Unix domain socket IPC (stdlib)
+# subprocess           — kubectl / systemctl / mirrord invocation (stdlib)
+# threading            — IPC server daemon thread (stdlib)
+# pathlib              — cross-platform path handling (stdlib)
+# tempfile             — atomic write support (stdlib)
+# json                 — mirrord config + IPC telemetry serialization (stdlib)
+# signal               — SIGTERM/SIGINT graceful shutdown in stub (stdlib)
+# argparse             — aegis_proxy_stub.py CLI interface (stdlib)
+# urllib.request       — upstream HTTP forwarding in stub (stdlib)
+
+# ── Optional: Enhanced font rendering ────────────────────────────────────────
+# Install JetBrains Mono or Fira Code for best console aesthetics:
+#   sudo apt install fonts-jetbrains-mono fonts-firacode

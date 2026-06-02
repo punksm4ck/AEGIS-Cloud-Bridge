@@ -1,0 +1,123 @@
+# ╔══════════════════════════════════════════════════════════════════╗
+# ║  AEGIS Cloud-Bridge · .gitignore                                ║
+# ║  PUNKS © tsann / punksm4ck                                     ║
+# ╚══════════════════════════════════════════════════════════════════╝
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+.installed.cfg
+MANIFEST
+.Python
+develop-eggs/
+downloads/
+lib/
+lib64/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env/
+
+# ── Runtime / Generated Configs ───────────────────────────────────────────────
+# mirrord intercept configs (generated at runtime per deployment)
+*.mirrord.json
+aegis-*.json
+
+# systemd unit files (generated at runtime per deployment)
+aegis-*.service
+
+# IPC socket
+aegis_ipc.sock
+/tmp/aegis_ipc.sock
+
+# ── Secrets & Credentials ─────────────────────────────────────────────────────
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+kubeconfig
+kubeconfig.*
+.kube/
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+*.log.*
+logs/
+/tmp/aegis_*.log
+
+# ── OS Artifacts ──────────────────────────────────────────────────────────────
+# Linux
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ── Editor / IDE ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+.project
+.pydevproject
+*.kate-swp
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+nosetests.xml
+test-results/
+
+# ── Distribution / Packaging ──────────────────────────────────────────────────
+*.spec
+*.deb
+*.rpm
+*.AppImage
+AEGIS*.tar.gz
+AEGIS*.zip
+
+# ── Temporary ────────────────────────────────────────────────────────────────
+.aegis_tmp_*
+tmp/
+temp/
+*.BAK
